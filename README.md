@@ -20,8 +20,8 @@ This project presents the design and implementation of an analog front-end for e
 ##  System Architecture
 
 ### Block Diagram
-![ECG Block Diagram](images/Block Diagram.jpeg)
-*Figure 1: Physical build of the instrumentation amplifier and filter stage*
+![ECG Block Diagram](images/BlockDiagram.jpeg)
+*Figure 1*
 
 
 
@@ -48,7 +48,7 @@ This project presents the design and implementation of an analog front-end for e
 
 
 ### Experimental Signal Output
-![ECG Signal Output](images/Osc Signal.jpeg)
+![ECG Signal Output](images/OscSignal.jpeg)
 *Figure 2: Real-time ECG signal displaying clear P, QRS, and T wave complexes.*
 
 ### Circuito Setup
