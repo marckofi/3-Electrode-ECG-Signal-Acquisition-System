@@ -29,7 +29,7 @@ This project presents the design and implementation of an analog front-end for e
 1. **Protection Circuit:** Input protection and patient isolation interface connected to electrodes A, B, and C (GND reference).
 2. **Instrumentation Amplifier ($A_v \approx 34$):** Amplifies the differential biopotential signal while attenuating common-mode noise.
 3. **High-Pass Filter ($f_c = 0.5\text{ Hz}$):** Removes DC offset voltages caused by electrode-skin polarization.
-4. **Notch Filter ($f_c = 60\text{ Hz}$):** Attenuates $60\text{ Hz}$ power-line interference.
+4. **Notch Filter ($f_c = 60\text{ Hz}$):** Attenuates $60\text{ Hz}$ power-line noise.
 5. **Low-Pass Filter ($f_c = 40\text{ Hz}$):** Limits bandwidth to suppress high-frequency muscle noise (EMG artifacts).
 6. **Non-Inverting Amplifier ($A_v \approx 56$):** Scales the conditioned ECG signal to line level for ADC acquisition.
 
@@ -37,7 +37,7 @@ This project presents the design and implementation of an analog front-end for e
 
 ##  Hardware & Tools
 
-* **Op-Amps:** TL081 / TL084 (Dual-supply configuration)
+* **Op-Amps:** TL081 / TL084  and AD620 (Dual-supply configuration +- 9V)
 * **Electrodes:** Standard Ag/AgCl disposable surface electrodes
 * **Schematics and simulation:** Tina / KiCad 10
 * **Data  Visualization:**  Oscilloscope
@@ -48,11 +48,18 @@ This project presents the design and implementation of an analog front-end for e
 
 
 ### Experimental Signal Output
-![ECG Signal Output](images/OscSignal.jpeg)
+
+<p align="center">
+  <img src="images/OscSignal.png" alt="ECG Signal Acquisition Block Diagram" width="60%">
+</p>
+
 *Figure 2: Real-time ECG signal displaying clear P, QRS, and T wave complexes.*
 
 ### Circuito Setup
-![ECG Signal Output](images/Circuit.jpeg)
+<p align="center">
+  <img src="images/Circuit.png" alt="ECG Signal Acquisition Block Diagram" width="60%">
+</p>
+
 *Figure 3: Physical build of the instrumentation amplifier and filter stages.*
 
 
