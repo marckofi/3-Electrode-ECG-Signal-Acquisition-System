@@ -35,10 +35,10 @@ This project presents the design and implementation of an analog front-end for e
 
 ##  Hardware & Tools
 
-* **Op-Amps:** TL084 / LM324 (Dual-supply configuration)
+* **Op-Amps:** TL081 / TL084 (Dual-supply configuration)
 * **Electrodes:** Standard Ag/AgCl disposable surface electrodes
-* **Simulation & Schematics:** LTspice / KiCad 9
-* **Data Processing / Visualization:** Python (NumPy, Matplotlib) / Oscilloscope
+* **Schematics and simulation:** Tina / KiCad 10
+* **Data  Visualization:**  Oscilloscope
 
 ---
 
