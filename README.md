@@ -38,6 +38,7 @@ This project presents the design and implementation of an analog front-end for e
 ##  Hardware & Tools
 
 * **Op-Amps:** TL081 / TL084  and AD620 (Dual-supply configuration +- 9V)
+* **Resistors and Capacitors:** Ceramic Capacitors and Carbon Resistors 1/4 W
 * **Electrodes:** Standard Ag/AgCl disposable surface electrodes
 * **Schematics and simulation:** Tina / KiCad 10
 * **Data  Visualization:**  Oscilloscope
@@ -61,6 +62,15 @@ This project presents the design and implementation of an analog front-end for e
 </p>
 
 *Figure 3: Physical build of the instrumentation amplifier and filter stages.*
+
+### Circuit Diagram 
+
+<p align="center">
+  <img src="images/CircuitoDiagram.png" alt="ECG Signal Acquisition Block Diagram" width="60%">
+</p>
+
+*Figure 3: ECG circuit diagram*
+
 
 
 
