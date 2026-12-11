@@ -56,7 +56,7 @@ This project presents the design and implementation of an analog front-end for e
 
 *Figure 2: Real-time ECG signal displaying clear P, QRS, and T wave complexes.*
 
-### Circuito Setup
+### Circuit Setup
 <p align="center">
   <img src="images/Circuit.png" alt="ECG Signal Acquisition Block Diagram" width="60%">
 </p>
